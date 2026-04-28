@@ -72,7 +72,7 @@ Power BI was used to create:
 
 # 📷 Dashboard Preview  
 
-
+![SME'S Dashboard](Amazon%20Stocks%20Dashboard.png)
 
 ---
 
