@@ -72,7 +72,7 @@ Power BI was used to create:
 
 # 📷 Dashboard Preview  
 
-*(Insert dashboard image here)*  
+
 
 ---
 
