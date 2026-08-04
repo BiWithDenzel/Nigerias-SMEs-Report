@@ -91,7 +91,6 @@ The SME Performance Dashboard provides stakeholders with a comprehensive ecosyst
 ---
 
 # 📌 Key KPIs  
-
 | KPI | Value |
 |-----|------|
 | Total MSMEs | 327,011,967 |
